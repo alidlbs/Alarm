@@ -52,6 +52,7 @@ jobs:
           chmod +x gradlew
           ./gradlew assembleDebug
 
+      
       - name: Surume yukle
         uses: softprops/action-gh-release@v2
         with:
